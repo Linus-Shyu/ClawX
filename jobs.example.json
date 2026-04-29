@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "job-open-source-morning",
+      "agentId": "main",
+      "name": "x-open-source-morning",
+      "description": "Daily X post about open source",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 9 * * *",
+        "tz": "America/New_York",
+        "staggerMs": 0
+      },
+      "sessionTarget": "session:daily-x",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Use the host browser profile named openclaw and publish exactly one original X post in English.\nTopic: open source.\nGoal: high engagement, credible builder voice, not spammy.\nRequirements:\n- 1 post only, publish it for real on X.\n- Under 260 characters.\n- Add 1 to 3 relevant hashtags.\n- Sound sharp, current, and opinionated in a useful way.\n- Avoid repeating ideas used recently in this session.\n- Do not use emojis.\n- If login, captcha, or manual confirmation is required, stop and report instead of guessing.\nAfter posting, reply with the exact post text.",
+        "thinking": "low",
+        "timeoutSeconds": 600,
+        "lightContext": true
+      },
+      "delivery": {
+        "mode": "none",
+        "channel": "last"
+      },
+      "sessionKey": "daily-x-open-source",
+      "state": {}
+    },
+    {
+      "id": "job-engineering-lunch",
+      "agentId": "main",
+      "name": "x-engineering-lunch",
+      "description": "Daily X post about software engineering",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 11 * * *",
+        "tz": "America/New_York",
+        "staggerMs": 0
+      },
+      "sessionTarget": "session:daily-x",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Use the host browser profile named openclaw and publish exactly one original X post in English.\nTopic: software engineering and product development.\nGoal: high engagement from developers and founders.\nRequirements:\n- 1 post only, publish it for real on X.\n- Under 260 characters.\n- Add 1 to 3 relevant hashtags.\n- Prefer a concrete insight, tradeoff, or hard-won lesson.\n- Avoid repeating ideas used recently in this session.\n- Do not use emojis.\n- If login, captcha, or manual confirmation is required, stop and report instead of guessing.\nAfter posting, reply with the exact post text.",
+        "thinking": "low",
+        "timeoutSeconds": 600,
+        "lightContext": true
+      },
+      "delivery": {
+        "mode": "none",
+        "channel": "last"
+      },
+      "sessionKey": "daily-x-engineering",
+      "state": {}
+    },
+    {
+      "id": "job-hackathon-afternoon",
+      "agentId": "main",
+      "name": "x-hackathon-afternoon",
+      "description": "Daily X post about hackathons and shipping fast",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 14 * * *",
+        "tz": "America/New_York",
+        "staggerMs": 0
+      },
+      "sessionTarget": "session:daily-x",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Use the host browser profile named openclaw and publish exactly one original X post in English.\nTopic: hackathons, shipping fast, demos, or founder energy.\nGoal: high engagement from builders.\nRequirements:\n- 1 post only, publish it for real on X.\n- Under 260 characters.\n- Add 1 to 3 relevant hashtags.\n- Make it feel practical and motivating, not cheesy.\n- Avoid repeating ideas used recently in this session.\n- Do not use emojis.\n- If login, captcha, or manual confirmation is required, stop and report instead of guessing.\nAfter posting, reply with the exact post text.",
+        "thinking": "low",
+        "timeoutSeconds": 600,
+        "lightContext": true
+      },
+      "delivery": {
+        "mode": "none",
+        "channel": "last"
+      },
+      "sessionKey": "daily-x-hackathon",
+      "state": {}
+    },
+    {
+      "id": "job-apple-evening",
+      "agentId": "main",
+      "name": "x-apple-evening",
+      "description": "Daily X post about Apple products and ecosystem",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 17 * * *",
+        "tz": "America/New_York",
+        "staggerMs": 0
+      },
+      "sessionTarget": "session:daily-x",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Use the host browser profile named openclaw and publish exactly one original X post in English.\nTopic: Apple products, Apple developer ecosystem, or product design decisions around Apple platforms.\nGoal: high engagement from Apple-focused builders and tech audience.\nRequirements:\n- 1 post only, publish it for real on X.\n- Under 260 characters.\n- Add 1 to 3 relevant hashtags.\n- Prefer a timely observation or strong product opinion.\n- Avoid repeating ideas used recently in this session.\n- Do not use emojis.\n- If login, captcha, or manual confirmation is required, stop and report instead of guessing.\nAfter posting, reply with the exact post text.",
+        "thinking": "low",
+        "timeoutSeconds": 600,
+        "lightContext": true
+      },
+      "delivery": {
+        "mode": "none",
+        "channel": "last"
+      },
+      "sessionKey": "daily-x-apple",
+      "state": {}
+    },
+    {
+      "id": "job-engagement-night",
+      "agentId": "main",
+      "name": "x-engagement-night",
+      "description": "Daily X post optimized for evening engagement",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 * * *",
+        "tz": "America/New_York",
+        "staggerMs": 0
+      },
+      "sessionTarget": "session:daily-x",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Use the host browser profile named openclaw and publish exactly one original X post in English.\nTopic: pick the most promising angle among open source, software engineering, hackathons, or Apple products for evening engagement.\nGoal: maximize replies and repost potential.\nRequirements:\n- 1 post only, publish it for real on X.\n- Under 260 characters.\n- Add 1 to 3 relevant hashtags.\n- Prefer a punchy take, question, or contrarian insight that still feels credible.\n- Avoid repeating ideas used recently in this session.\n- Do not use emojis.\n- If login, captcha, or manual confirmation is required, stop and report instead of guessing.\nAfter posting, reply with the exact post text.",
+        "thinking": "low",
+        "timeoutSeconds": 600,
+        "lightContext": true
+      },
+      "delivery": {
+        "mode": "none",
+        "channel": "last"
+      },
+      "sessionKey": "daily-x-engagement",
+      "state": {}
+    }
+  ]
+}

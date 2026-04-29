@@ -1,0 +1,5 @@
+{
+  "ollama:default": {
+    "apiKey": "<YOUR_LOCAL_MODEL_API_KEY>"
+  }
+}
